@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #333;
+    color: rgb(238, 214, 214);
+    padding: 10px 20px;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+}
+
+.center {
+    font-size: 50px;
+    font-weight: bold;
+    margin-left: 20px;
+    
+}
+
+/* Right links */
+.right a {
+    color: rgb(192, 221, 220);
+    
+    margin-left: 15px;
+}
+
+.right a:hover {
+    text-decoration: underline;
+}
+
+/* Navigation */
+.nav {
+    background-color: #444;
+    padding: 10px;
+    text-align: center;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* Section */
+section {
+    padding: 50px;
+}
